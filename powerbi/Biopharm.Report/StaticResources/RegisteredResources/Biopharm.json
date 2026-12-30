@@ -1,16 +1,16 @@
 {
   "name": "Revue Biopharm",
   "dataColors": [
-    "#205375",
-    "#087E73",
-    "#64748B",
-    "#B44949",
-    "#132238"
+    "#406883",
+    "#087456",
+    "#586E69",
+    "#AD4839",
+    "#182E29"
   ],
   "background": "#FFFFFF",
-  "foreground": "#132238",
-  "tableAccent": "#087E73",
-  "good": "#087E73",
-  "bad": "#B44949",
-  "neutral": "#64748B"
+  "foreground": "#182E29",
+  "tableAccent": "#087456",
+  "good": "#087456",
+  "bad": "#AD4839",
+  "neutral": "#586E69"
 }

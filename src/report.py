@@ -15,14 +15,14 @@ c = canvas.Canvas(str(r / "business_analysis.pdf"), pagesize=(1024, 640), invari
 c.setTitle("BIOPHARM | Revue de performance 2025")
 c.setAuthor("saidxcode")
 N, B, T, R, G, L, W, F = (
-    "#132238",
-    "#205375",
-    "#087E73",
-    "#AC4548",
-    "#506579",
-    "#D5DFE5",
+    "#182E29",
+    "#406883",
+    "#087456",
+    "#AD4839",
+    "#536A64",
+    "#D6E2DA",
     "#FFFFFF",
-    "#F0F5F7",
+    "#EFF5F0",
 )
 
 
@@ -35,9 +35,9 @@ def txt(x, y, s, z=13, col=N, bold=False, end=False):
     (c.drawRightString if end else c.drawString)(x, 640 - y, str(s))
 
 
-def box(x, y, w, h, col):
+def box(x, y, w, h, col, radius=4):
     c.setFillColor(HexColor(col))
-    c.rect(x, 640 - y - h, w, h, stroke=0, fill=1)
+    c.roundRect(x, 640 - y - h, w, h, min(w / 2, h / 2, radius), stroke=0, fill=1)
 
 
 def line(x, y, X, Y, col=L, w=1):
@@ -51,29 +51,34 @@ def num(v, d=0):
 
 
 def start(i, section, title, subtitle, ref):
-    box(0, 0, 1024, 43, N)
-    box(0, 0, 9, 43, T)
-    txt(35, 28, "BIOPHARM", 16, W, True)
-    txt(153, 27, "/     ALGÉRIE      ·      COMPTES CONSOLIDÉS", 10, "#BFD2E1", True)
-    txt(989, 27, section.upper() + "      /      EXERCICE 2025", 11, W, True, True)
+    box(0, 0, 1024, 640, "#FCFDFB", 0)
+    box(35, 17, 29, 29, "#104D3B", 9)
+    for j, height in enumerate([7, 12, 17]):
+        box(41 + j * 6, 40 - height, 4, height, W if j < 2 else "#ABDFAB")
+    txt(75, 38, "Biopharm", 19, N, True)
+    txt(182, 36, "ALGÉRIE     /     COMPTES CONSOLIDÉS", 10, G, True)
+    tag = section.upper() + ("    ·    2025" if i != 5 else "")
+    width = stringWidth(tag, "Helvetica-Bold", 10) + 30
+    box(989 - width, 18, width, 26, "#E1F0E4", 13)
+    txt(974, 35, tag, 10, T, True, True)
     txt(35, 88, title, 26, N, True)
     txt(35, 113, subtitle, 14, G)
-    line(35, 134, 989, 134)
+    if i > 1:
+        line(35, 134, 989, 134)
     line(35, 603, 989, 603)
     txt(35, 624, ref, 10, G)
     txt(989, 624, f"ÉTUDE INDÉPENDANTE      /      {i}   SUR   5", 10, G, True, True)
 
 
 def note(title, s1, s2):
-    box(35, 506, 954, 81, F)
-    box(35, 506, 4, 81, T)
+    box(35, 506, 954, 81, "#E6F2E9", 15)
     txt(53, 528, title, 13, T, True)
     txt(53, 551, s1, 13)
     txt(53, 571, s2, 13)
 
 
 def table(x, y, w, head, rows, h=35):
-    box(x, y, w, 30, N)
+    box(x, y, w, 30, "#17483B", 9)
     for j, title in enumerate(head):
         txt(
             x + 11
@@ -140,22 +145,32 @@ start(
 for i, (label, key) in enumerate(
     [
         ("CHIFFRE D’AFFAIRES", "ca"),
-        ("EXCÉDENT BRUT D’EXPLOITATION", "ebe"),
+        ("EBE", "ebe"),
         ("RÉSULTAT OPÉRATIONNEL", "ro"),
         ("RÉSULTAT NET", "net"),
     ]
 ):
-    x = 36 + i * 243
-    if i:
-        line(x - 18, 149, x - 18, 221)
+    x = 35 + i * 242
+    box(x, 134, 228, 101, "#104D3B" if i == 0 else F, 16)
+    ink, secondary = (N, G) if i else (W, "#D4EDDD")
     v = a[key].loc[2025]
     d = (v / a[key].loc[2024] - 1) * 100
-    txt(x, 164, label, 11, G, True)
-    txt(x, 198, num(v), 29, N, True)
-    txt(x + 111, 197, "M DA", 11, G)
-    txt(x, 219, ("+" if d > 0 else "") + num(d, 2) + " %", 12, T if d > 0 else R, True)
-    txt(x + 68, 219, "sur un an", 11, G)
-line(35, 239, 989, 239)
+    txt(x + 15, 157, label, 10, secondary, True)
+    txt(x + 15, 192, num(v), 29, ink, True)
+    txt(x + 113, 191, "M DA", 11, secondary)
+    txt(
+        x + 15,
+        218,
+        ("+" if d > 0 else "") + num(d, 2) + " %",
+        12,
+        (T if d > 0 else R) if i else "#FFCEB6",
+        True,
+    )
+    txt(x + 78, 218, "sur un an", 11, secondary)
+    spark = (a[key] - a[key].min()) / (a[key].max() - a[key].min())
+    pts = [(x + 150 + j * 6, 213 - val * 29) for j, val in enumerate(spark)]
+    for p, q in zip(pts, pts[1:]):
+        line(*p, *q, T if i else "#AEE5B3", 1.7)
 txt(35, 268, "Chiffre d’affaires sur onze exercices", 16, N, True)
 lineplot(
     66,

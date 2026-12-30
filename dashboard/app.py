@@ -10,7 +10,7 @@ data = root / "processed"
 annual = pd.read_csv(data / "annual.csv", index_col="year")
 entities = pd.read_csv(data / "entities.csv", index_col="year")
 interim = pd.read_csv(data / "interim.csv", index_col="period")
-navy, blue, teal, red, grey = "#132238", "#205375", "#087E73", "#B44949", "#64748B"
+navy, blue, teal, red, grey = "#182E29", "#406883", "#087456", "#AD4839", "#586E69"
 
 
 def fr(x, d=0):
@@ -28,7 +28,7 @@ def show(fig, title):
         legend=dict(orientation="h", y=1.14),
         hovermode="x unified",
     )
-    fig.update_yaxes(gridcolor="#E2E8EE", zerolinecolor=grey)
+    fig.update_yaxes(gridcolor="#DDE7E1", zerolinecolor=grey)
     st.plotly_chart(fig, width="stretch", theme=None, config={"displayModeBar": False})
 
 
@@ -61,7 +61,7 @@ def bars(s, title):
         )
     )
     fig.update_xaxes(
-        range=[min(0, s.min()) * 1.35, max(0, s.max()) * 1.35], gridcolor="#E2E8EE"
+        range=[min(0, s.min()) * 1.35, max(0, s.max()) * 1.35], gridcolor="#DDE7E1"
     )
     show(fig, title)
 

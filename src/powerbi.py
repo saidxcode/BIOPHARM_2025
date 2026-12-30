@@ -61,13 +61,13 @@ write(
 )
 theme = {
     "name": "Revue Biopharm",
-    "dataColors": ["#205375", "#087E73", "#64748B", "#B44949", "#132238"],
+    "dataColors": ["#406883", "#087456", "#586E69", "#AD4839", "#182E29"],
     "background": "#FFFFFF",
-    "foreground": "#132238",
-    "tableAccent": "#087E73",
-    "good": "#087E73",
-    "bad": "#B44949",
-    "neutral": "#64748B",
+    "foreground": "#182E29",
+    "tableAccent": "#087456",
+    "good": "#087456",
+    "bad": "#AD4839",
+    "neutral": "#586E69",
 }
 write(R / "StaticResources/RegisteredResources/Biopharm.json", theme)
 write(
@@ -287,15 +287,40 @@ def plot(page, num, kind, title, fields, x, y, w, h):
         "visualType": kind,
         "query": {"queryState": query},
         "visualContainerObjects": {
+            "background": [
+                {
+                    "properties": {
+                        "show": lit("true"),
+                        "color": {
+                            "solid": {
+                                "color": lit("'#F0F7F2'" if num < 4 else "'#FFFFFF'")
+                            }
+                        },
+                        "transparency": lit("0D"),
+                    }
+                }
+            ],
+            "border": [
+                {
+                    "properties": {
+                        "show": lit("true"),
+                        "radius": lit("16D"),
+                        "color": {"solid": {"color": lit("'#DBE6DE'")}},
+                    }
+                }
+            ],
             "title": [
                 {
                     "properties": {
                         "show": lit("true"),
                         "text": lit("'" + title.replace("'", "''") + "'"),
-                        "fontSize": lit("14D"),
+                        "fontSize": lit("12D" if num < 5 else "13D"),
+                        "fontColor": {"solid": {"color": lit("'#184C3A'")}},
+                        "bold": lit("true"),
+                        "titleWrap": lit("true"),
                     }
                 }
-            ]
+            ],
         },
     }
     write(
@@ -360,6 +385,18 @@ pages = [
         ["Ventes intermédiaires", "EBE intermédiaire", "Net intermédiaire"],
     ),
 ]
+cards = [
+    ["CA", "Croissance du CA", "EBE", "Résultat net"],
+    ["CA", "Croissance du CA", "Effet volume", "Effet unitaire"],
+    ["Marge EBE", "Marge opérationnelle", "Marge nette", "Reprises"],
+    ["BFR commercial", "Fonds de roulement", "Flux opérationnel", "Investissements"],
+    [
+        "Flux opérationnel",
+        "Investissements",
+        "Solde après CAPEX",
+        "Cinq jours de ventes",
+    ],
+]
 order = []
 for i, (title, left, right, table) in enumerate(pages):
     page = ident(title)
@@ -375,12 +412,12 @@ for i, (title, left, right, table) in enumerate(pages):
             "height": 720,
         },
     )
-    for j, k in enumerate(["CA", "Croissance du CA", "EBE", "Résultat net"]):
+    for j, k in enumerate(cards[i]):
         plot(
             page,
             j,
             "card",
-            k + (" · M DA" if j != 1 else ""),
+            k + ("" if k.startswith(("Croissance", "Marge")) else " · M DA"),
             {"Values": [k]},
             24 + 249 * j,
             10,
@@ -388,18 +425,24 @@ for i, (title, left, right, table) in enumerate(pages):
             115,
         )
     plot(page, 4, "slicer", "Exercice", {"Values": ["Annuel.year"]}, 1020, 10, 235, 116)
+    left_width = [723, 476, 683, 624, 695][i]
+    chart_height = [319, 305, 335, 315, 327][i]
     for j, (caption, ys) in enumerate([left, right]):
         by_entity = i == 1 and j == 1
         plot(
             page,
             5 + j,
-            "clusteredBarChart" if by_entity else "lineChart",
+            "clusteredBarChart"
+            if by_entity
+            else "clusteredColumnChart"
+            if (i, j) in {(1, 0), (2, 1), (3, 0), (4, 1)}
+            else "lineChart",
             caption,
             {"Category": ["Entites.entite" if by_entity else "Annuel.year"], "Y": ys},
-            22 + 624 * j,
+            22 + (left_width + 18) * j,
             144,
-            605,
-            319,
+            1216 - left_width if j else left_width,
+            chart_height,
         )
     keys = (
         ["Annuel.year", "Entites.entite"]
@@ -417,9 +460,9 @@ for i, (title, left, right, table) in enumerate(pages):
         else title + " · montants en M DA",
         {"Values": keys + table},
         22,
-        480,
+        161 + chart_height,
         1234,
-        222,
+        541 - chart_height,
     )
 write(
     D / "pages/pages.json",
