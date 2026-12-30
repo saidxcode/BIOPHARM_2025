@@ -1,0 +1,16 @@
+digraph model {
+  graph [rankdir=LR, bgcolor="white",nodesep=.32,ranksep=.58,pad=.22];
+  node [shape=box,style="filled",color="#dae3eb",fillcolor="#eff4f8",fontname="Helvetica",fontcolor="#132238",margin=".20,.12"];
+  edge [color="#45657d",arrowsize=.65];
+  sources [label="sources\nsource · url · sha256"];
+  periods [label="periods\nperiod · yr · frequency"];
+  metrics [label="metrics\nmetric · family"];
+  facts [label="facts\nperiod × metric\nsource · page · block · mdzd",fillcolor="#132238",fontcolor=white];
+  annual [label="annual\nExercices seuls",fillcolor="#087e73",fontcolor=white];
+  inflation [label="inflation\nyr · cpi"];
+  analyses [label="growth   /   profit   /   liquidity"];
+  bridge [label="bridge\nFiliales et éliminations"];
+  {sources periods metrics} -> facts;
+  volumes [label="volumes\nyr · millions de boîtes"]; mix [label="distribution_mix"]; volumes -> mix; facts -> mix;
+  facts -> annual; inflation -> annual; annual -> analyses; facts -> bridge; analyses -> bridge;
+}

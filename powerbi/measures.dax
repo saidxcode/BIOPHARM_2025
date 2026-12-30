@@ -10,6 +10,8 @@ DEFINE
     MEASURE 'Annuel'[BFR commercial] = VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_bfr_commercial]), Annuel[year] = y)
     MEASURE 'Annuel'[Fonds de roulement] = VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_fonds_roulement]), Annuel[year] = y)
     MEASURE 'Annuel'[Reprises] = VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_reprises]), Annuel[year] = y)
+    MEASURE 'Annuel'[Effet volume] = VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_effet_volume]), Annuel[year] = y)
+    MEASURE 'Annuel'[Effet unitaire] = VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_effet_unitaire]), Annuel[year] = y)
     MEASURE 'Annuel'[Stocks nets] = VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_stocks]), Annuel[year] = y)
     MEASURE 'Annuel'[Clients nets] = VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_clients]), Annuel[year] = y)
     MEASURE 'Annuel'[Dettes fournisseurs] = VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_fournisseurs]), Annuel[year] = y)

@@ -17,6 +17,7 @@ from pipeline import DATA, ROOT
 def extract(folder, ocr):
     folder.mkdir(exist_ok=True, parents=True)
     cells = list(csv.DictReader((DATA / "raw/observations.csv").open()))
+    volumes = list(csv.DictReader((DATA / "raw/volumes.csv").open()))
     log = []
     for item in csv.DictReader((DATA / "source_register.csv").open()):
         key = item["source"]
@@ -32,6 +33,20 @@ def extract(folder, ocr):
         if hashlib.sha256(file.read_bytes()).hexdigest() != item["sha256"]:
             raise ValueError(f"{key}: version différente, vérifier la source")
         with pymupdf.open(file) as doc:
+            for v in volumes:
+                if v["source"] != key:
+                    continue
+                for activity in ["production", "distribution", "repartition"]:
+                    idx = int(v[activity + "_page"]) - 1
+                    text = " ".join(doc[idx].get_text().split())
+                    matches = re.findall(
+                        r"([0-9]+(?:,[0-9]+)?) millions(?: de bo[iî]tes| clients)",
+                        text,
+                        re.I,
+                    )
+                    amounts = {float(m.replace(",", ".")) for m in matches}
+                    if amounts != {float(v[activity + "_m"])}:
+                        raise ValueError((key, idx + 1, activity, amounts))
             for page in sorted({int(r["page"]) for r in cells if r["source"] == key}):
                 p = doc[page - 1]
                 prefix = folder / f"{key}-{page}"

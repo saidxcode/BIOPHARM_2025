@@ -19,3 +19,9 @@ CREATE TABLE IF NOT EXISTS facts (
 );
 CREATE TABLE IF NOT EXISTS inflation (yr int PRIMARY KEY, cpi numeric NOT NULL CHECK(cpi>0));
 CREATE INDEX IF NOT EXISTS fact_by_metric ON facts(metric,period);
+CREATE TABLE IF NOT EXISTS volumes (
+ yr int PRIMARY KEY, source text REFERENCES sources,
+ production_page int, production_m numeric CHECK(production_m>0),
+ distribution_page int, distribution_m numeric CHECK(distribution_m>0),
+ repartition_page int, repartition_m numeric CHECK(repartition_m>0)
+);

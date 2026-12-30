@@ -14,9 +14,10 @@ def load(dsn):
         with conn.cursor() as c:
             files = sorted((ROOT / "sql").glob("*.sql"))
             c.execute(files[0].read_text())
-            c.execute("TRUNCATE facts, periods, metrics, sources, inflation")
+            c.execute("TRUNCATE facts, periods, metrics, sources, inflation, volumes")
             for table, path in [
                 ("sources", DATA / "source_register.csv"),
+                ("volumes", DATA / "raw/volumes.csv"),
                 ("inflation", DATA / "raw/cpi.csv"),
             ]:
                 with c.copy(f"COPY {table} FROM STDIN WITH (FORMAT csv, HEADER)") as cp:
@@ -56,6 +57,16 @@ def load(dsn):
             for y, delta in c.fetchall():
                 if abs(float(delta) - a.ca.diff().loc[y]) > 1:
                     raise ValueError((y, delta))
+            c.execute(
+                "SELECT yr,volume_effect,unit_effect FROM distribution_mix WHERE yr>2023"
+            )
+            for y, v, u in c.fetchall():
+                if (
+                    abs(float(v) - a.loc[y, "effet_volume"]) > 1e-6
+                    or abs(float(u) - a.loc[y, "effet_unitaire"]) > 1e-6
+                ):
+                    raise ValueError(y)
+                checked += 2
             print("SQL/Python:", checked, "non-null comparisons OK")
 
 

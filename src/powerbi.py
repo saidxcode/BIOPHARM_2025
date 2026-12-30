@@ -134,6 +134,8 @@ for k, label in {
     "bfr_commercial": "BFR commercial",
     "fonds_roulement": "Fonds de roulement",
     "reprises": "Reprises",
+    "effet_volume": "Effet volume",
+    "effet_unitaire": "Effet unitaire",
     "stocks": "Stocks nets",
     "clients": "Clients nets",
     "fournisseurs": "Dettes fournisseurs",
@@ -323,7 +325,7 @@ pages = [
     ),
     (
         "Ventes",
-        ("Ventes consolidées · M DA", ["CA"]),
+        ("Distribution · effets en M DA", ["Effet volume", "Effet unitaire"]),
         ("Variation par entité, éliminations incluses · M DA", ["Contribution"]),
         ["Ventes après éliminations", "Contribution"],
     ),

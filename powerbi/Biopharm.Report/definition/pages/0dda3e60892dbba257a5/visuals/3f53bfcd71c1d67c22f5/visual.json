@@ -40,10 +40,23 @@
                       "Entity": "Annuel"
                     }
                   },
-                  "Property": "CA"
+                  "Property": "Effet volume"
                 }
               },
-              "queryRef": "Annuel.CA"
+              "queryRef": "Annuel.Effet volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Annuel"
+                    }
+                  },
+                  "Property": "Effet unitaire"
+                }
+              },
+              "queryRef": "Annuel.Effet unitaire"
             }
           ]
         }
@@ -63,7 +76,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Ventes consolidées · M DA'"
+                  "Value": "'Distribution · effets en M DA'"
                 }
               }
             },

@@ -133,6 +133,25 @@ elif page == "Ventes":
     st.write(
         f"Variation consolidée de {fr(a.ca - b.ca)} M DA, dont {fr(x.loc['Eliminations', 'Écart'])} M DA liés aux éliminations. Les ventes par entité incluent des flux internes."
     )
+    st.subheader("Distribution · volumes et chiffre d’affaires par boîte")
+    st.dataframe(
+        hist.loc[
+            2023:, ["distribution_m", "da_boite", "effet_volume", "effet_unitaire"]
+        ]
+        .rename(
+            columns={
+                "distribution_m": "Millions de boîtes",
+                "da_boite": "DA / boîte",
+                "effet_volume": "Effet volume (M DA)",
+                "effet_unitaire": "Effet unitaire (M DA)",
+            }
+        )
+        .round(2),
+        width="stretch",
+    )
+    st.caption(
+        "Le CA par boîte dépend de la gamme, des prix et des remises. Les volumes sont arrondis. Aucun effet de prix pur ne peut être isolé."
+    )
 elif page == "Rentabilité":
     st.header("Comment évolue le résultat opérationnel ?")
     steps = ["ebe", "autres_produits", "autres_charges", "dotations", "reprises"]

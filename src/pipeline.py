@@ -102,6 +102,12 @@ def build():
         or a[["ca", "ebe", "net", "ro", "cpi"]].isna().any().any()
     ):
         raise ValueError("Incomplete history")
+    volumes = pd.read_csv(DATA / "raw/volumes.csv").set_index("year")
+    v = volumes[["production_m", "distribution_m", "repartition_m"]].copy()
+    v["da_boite"] = sales.Distribution.reindex(v.index) / v.distribution_m
+    v["effet_volume"] = v.distribution_m.diff() * v.da_boite.shift(1)
+    v["effet_unitaire"] = v.da_boite.diff() * v.distribution_m
+    a = a.join(v, validate="1:1")
     OUT.mkdir(exist_ok=True)
     interim = wide.loc[wide.index.str.len() > 4, ["ca", "ebe", "ro", "net", "capex"]]
     for name, frame in [
