@@ -61,7 +61,7 @@ Une base PostgreSQL existante convient aussi avec la variable d’environnement 
 
 Télécharger [le dépôt complet](https://github.com/saidxcode/BIOPHARM_2025/archive/refs/heads/main.zip), extraire le dossier et ouvrir [Biopharm.pbip](../powerbi/Biopharm.pbip) sous Windows. Actualiser le modèle importé. Les requêtes Power Query embarquent les trois tables du millésime. Aucun identifiant de connexion n’est requis pour ce modèle.
 
-Le projet contient cinq pages, 40 visuels et [31 mesures DAX](../powerbi/measures.dax). La vue des périodes intermédiaires reste indépendante du filtre annuel. Les contrôles portent sur les schémas JSON et les références de champs. Le rendu et l’exécution DAX n’ont pas été vérifiés dans Desktop. L’illustration du README reprend la première page du PDF.
+Le projet contient cinq pages, 40 visuels et [31 mesures DAX](../powerbi/measures.dax). La vue des périodes intermédiaires reste indépendante du filtre annuel. Les contrôles portent sur les schémas JSON et les références de champs. Le rendu et l’exécution DAX n’ont pas été vérifiés dans Desktop. L’illustration du README montre la vue d’ensemble de l’application React pour 2025.
 
 ```bash
 python src/powerbi.py

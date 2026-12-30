@@ -1,12 +1,14 @@
-# Biopharm Algérie · Performance commerciale 2025
+# Biopharm Algérie · Ventes, rentabilité et trésorerie en 2025
+
+Ce tableau de bord interactif retrace onze ans de performance financière de Biopharm. Comparez les ventes des filiales, identifiez les postes qui expliquent la variation du résultat et simulez l’effet des délais de paiement sur la trésorerie.
 
 [**Explorer le tableau de bord**](https://biopharm-2025.glazedhake256.chatgpt.site) · [Synthèse PDF](reports/executive_summary.pdf) · [Rapport complet](reports/business_analysis.pdf) · [Power BI](powerbi/) · [Reproduire l’analyse](docs/reproduction.md)
+
+[![Tableau de bord Biopharm 2025 · Indicateurs du groupe, évolution du chiffre d’affaires et répartition des ventes par entité](reports/dashboard.png)](https://biopharm-2025.glazedhake256.chatgpt.site)
 
 **Pourquoi le résultat opérationnel tient-il alors que les ventes baissent ?**
 
 En 2025, le chiffre d’affaires recule de **1,47 %** et l’excédent brut d’exploitation de **8,82 %**. Les reprises de provisions et de pertes de valeur augmentent de 1 379 M DA. Elles compensent le recul de l’EBE et permettent au résultat opérationnel de rester proche de son niveau de 2024.
-
-[![Première page du rapport de gestion 2025, chiffres clés et évolution des ventes](reports/overview.png)](reports/business_analysis.pdf)
 
 ## Trois points à examiner
 
