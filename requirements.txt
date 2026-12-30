@@ -1,0 +1,6 @@
+pandas>=2.2,<3
+psycopg[binary]>=3.2,<4
+pymupdf>=1.25,<2
+plotly>=6,<8
+streamlit>=1.50,<2
+pytest>=8,<10
