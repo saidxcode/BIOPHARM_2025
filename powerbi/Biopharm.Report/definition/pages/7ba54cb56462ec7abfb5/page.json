@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "7ba54cb56462ec7abfb5",
+  "displayName": "Trésorerie et suivi 2026",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}

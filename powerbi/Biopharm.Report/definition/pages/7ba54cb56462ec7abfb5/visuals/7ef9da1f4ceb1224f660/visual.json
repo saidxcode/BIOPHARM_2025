@@ -1,0 +1,104 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "7ef9da1f4ceb1224f660",
+  "position": {
+    "x": 22,
+    "y": 480,
+    "width": 1234,
+    "height": 222,
+    "z": 7,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Periodes"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "Periodes.period"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Periodes"
+                    }
+                  },
+                  "Property": "Ventes intermédiaires"
+                }
+              },
+              "queryRef": "Periodes.Ventes intermédiaires"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Periodes"
+                    }
+                  },
+                  "Property": "EBE intermédiaire"
+                }
+              },
+              "queryRef": "Periodes.EBE intermédiaire"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Periodes"
+                    }
+                  },
+                  "Property": "Net intermédiaire"
+                }
+              },
+              "queryRef": "Periodes.Net intermédiaire"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Actualité intermédiaire · indépendante du filtre annuel'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

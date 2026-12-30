@@ -1,0 +1,108 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "47947a0f6a430142cec1",
+  "position": {
+    "x": 646,
+    "y": 144,
+    "width": 605,
+    "height": 319,
+    "z": 6,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Annuel"
+                    }
+                  },
+                  "Property": "year"
+                }
+              },
+              "queryRef": "Annuel.year"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Annuel"
+                    }
+                  },
+                  "Property": "Marge EBE"
+                }
+              },
+              "queryRef": "Annuel.Marge EBE"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Annuel"
+                    }
+                  },
+                  "Property": "Marge opérationnelle"
+                }
+              },
+              "queryRef": "Annuel.Marge opérationnelle"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Annuel"
+                    }
+                  },
+                  "Property": "Marge nette"
+                }
+              },
+              "queryRef": "Annuel.Marge nette"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Marges du groupe'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

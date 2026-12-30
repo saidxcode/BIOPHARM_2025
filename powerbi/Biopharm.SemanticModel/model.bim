@@ -1,0 +1,598 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "fr-FR",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Annuel",
+        "columns": [
+          {
+            "name": "year",
+            "sourceColumn": "year",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_achats",
+            "sourceColumn": "val_achats",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_actif",
+            "sourceColumn": "val_actif",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_actif_courant",
+            "sourceColumn": "val_actif_courant",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_autres_charges",
+            "sourceColumn": "val_autres_charges",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_autres_produits",
+            "sourceColumn": "val_autres_produits",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_ca",
+            "sourceColumn": "val_ca",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_capitaux",
+            "sourceColumn": "val_capitaux",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_clients",
+            "sourceColumn": "val_clients",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_delta_cash",
+            "sourceColumn": "val_delta_cash",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_dotations",
+            "sourceColumn": "val_dotations",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_ebe",
+            "sourceColumn": "val_ebe",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_financier",
+            "sourceColumn": "val_financier",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_flux_fin",
+            "sourceColumn": "val_flux_fin",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_flux_inv",
+            "sourceColumn": "val_flux_inv",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_flux_op",
+            "sourceColumn": "val_flux_op",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_fournisseurs",
+            "sourceColumn": "val_fournisseurs",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_liquidites",
+            "sourceColumn": "val_liquidites",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_net",
+            "sourceColumn": "val_net",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_part_groupe",
+            "sourceColumn": "val_part_groupe",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_passif_courant",
+            "sourceColumn": "val_passif_courant",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_passif_long",
+            "sourceColumn": "val_passif_long",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_personnel",
+            "sourceColumn": "val_personnel",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_production_stockee",
+            "sourceColumn": "val_production_stockee",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_reprises",
+            "sourceColumn": "val_reprises",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_ro",
+            "sourceColumn": "val_ro",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_services",
+            "sourceColumn": "val_services",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_stocks",
+            "sourceColumn": "val_stocks",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_taxes",
+            "sourceColumn": "val_taxes",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_tresorerie_passive",
+            "sourceColumn": "val_tresorerie_passive",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_va",
+            "sourceColumn": "val_va",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_cpi",
+            "sourceColumn": "val_cpi",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_ca_constant",
+            "sourceColumn": "val_ca_constant",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_croissance",
+            "sourceColumn": "val_croissance",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_croissance_reelle",
+            "sourceColumn": "val_croissance_reelle",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_marge_ebe",
+            "sourceColumn": "val_marge_ebe",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_marge_net",
+            "sourceColumn": "val_marge_net",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_marge_ro",
+            "sourceColumn": "val_marge_ro",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_bfr_commercial",
+            "sourceColumn": "val_bfr_commercial",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_fonds_roulement",
+            "sourceColumn": "val_fonds_roulement",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_capex",
+            "sourceColumn": "val_capex",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_flux_apres_capex",
+            "sourceColumn": "val_flux_apres_capex",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_intensite_capex",
+            "sourceColumn": "val_intensite_capex",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_roa",
+            "sourceColumn": "val_roa",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_roe",
+            "sourceColumn": "val_roe",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_rotation_actif",
+            "sourceColumn": "val_rotation_actif",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_dso",
+            "sourceColumn": "val_dso",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_couverture_achats",
+            "sourceColumn": "val_couverture_achats",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_delai_fournisseurs_proxy",
+            "sourceColumn": "val_delai_fournisseurs_proxy",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_cycle_proxy",
+            "sourceColumn": "val_cycle_proxy",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "val_charges_ca",
+            "sourceColumn": "val_charges_ca",
+            "dataType": "double",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "CA",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_ca]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "EBE",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_ebe]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Résultat opérationnel",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_ro]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Résultat net",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_net]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "CA constant 2025",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_ca_constant]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Flux opérationnel",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_flux_op]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Investissements",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_capex]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Solde après CAPEX",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_flux_apres_capex]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "BFR commercial",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_bfr_commercial]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Fonds de roulement",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_fonds_roulement]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Reprises",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_reprises]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Stocks nets",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_stocks]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Clients nets",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_clients]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Dettes fournisseurs",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_fournisseurs]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Personnel signé",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE(MAX(Annuel[val_personnel]), Annuel[year] = y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Marge EBE",
+            "expression": "DIVIDE([EBE], [CA])",
+            "formatString": "0.00%;(0.00%);0.00%"
+          },
+          {
+            "name": "Marge opérationnelle",
+            "expression": "DIVIDE([Résultat opérationnel], [CA])",
+            "formatString": "0.00%;(0.00%);0.00%"
+          },
+          {
+            "name": "Marge nette",
+            "expression": "DIVIDE([Résultat net], [CA])",
+            "formatString": "0.00%;(0.00%);0.00%"
+          },
+          {
+            "name": "CA précédent",
+            "expression": "VAR y = MAX(Annuel[year]) RETURN CALCULATE([CA], FILTER(ALL(Annuel), Annuel[year] = y - 1))",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Croissance du CA",
+            "expression": "DIVIDE([CA] - [CA précédent], [CA précédent])",
+            "formatString": "0.00%;(0.00%);0.00%"
+          },
+          {
+            "name": "Cinq jours de ventes",
+            "expression": "DIVIDE(5 * [CA],365)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Jours clients",
+            "expression": "SELECTEDVALUE(Annuel[val_dso])",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Couverture des stocks",
+            "expression": "SELECTEDVALUE(Annuel[val_couverture_achats])",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Jours fournisseurs estimés",
+            "expression": "SELECTEDVALUE(Annuel[val_delai_fournisseurs_proxy])",
+            "formatString": "0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Annuel",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Table.FromRecords(Json.Document(Binary.FromText(\"W3sieWVhciI6MjAxNSwidmFsX2FjaGF0cyI6bnVsbCwidmFsX2FjdGlmIjpudWxsLCJ2YWxfYWN0aWZfY291cmFudCI6bnVsbCwidmFsX2F1dHJlc19jaGFyZ2VzIjpudWxsLCJ2YWxfYXV0cmVzX3Byb2R1aXRzIjpudWxsLCJ2YWxfY2EiOjUxMDQzLCJ2YWxfY2FwaXRhdXgiOm51bGwsInZhbF9jbGllbnRzIjpudWxsLCJ2YWxfZGVsdGFfY2FzaCI6bnVsbCwidmFsX2RvdGF0aW9ucyI6bnVsbCwidmFsX2ViZSI6NDY5OCwidmFsX2ZpbmFuY2llciI6bnVsbCwidmFsX2ZsdXhfZmluIjpudWxsLCJ2YWxfZmx1eF9pbnYiOm51bGwsInZhbF9mbHV4X29wIjpudWxsLCJ2YWxfZm91cm5pc3NldXJzIjpudWxsLCJ2YWxfbGlxdWlkaXRlcyI6bnVsbCwidmFsX25ldCI6NDQ1NCwidmFsX3BhcnRfZ3JvdXBlIjpudWxsLCJ2YWxfcGFzc2lmX2NvdXJhbnQiOm51bGwsInZhbF9wYXNzaWZfbG9uZyI6bnVsbCwidmFsX3BlcnNvbm5lbCI6bnVsbCwidmFsX3Byb2R1Y3Rpb25fc3RvY2tlZSI6bnVsbCwidmFsX3JlcHJpc2VzIjpudWxsLCJ2YWxfcm8iOjU5NzQsInZhbF9zZXJ2aWNlcyI6bnVsbCwidmFsX3N0b2NrcyI6bnVsbCwidmFsX3RheGVzIjpudWxsLCJ2YWxfdHJlc29yZXJpZV9wYXNzaXZlIjpudWxsLCJ2YWxfdmEiOm51bGwsInZhbF9jcGkiOjEyNi43MzY2NDY0LCJ2YWxfY2FfY29uc3RhbnQiOjg0MzgxLjY3ODg4MDAwMDAwNywidmFsX2Nyb2lzc2FuY2UiOm51bGwsInZhbF9jcm9pc3NhbmNlX3JlZWxsZSI6bnVsbCwidmFsX21hcmdlX2ViZSI6OS4yMDQwMDQ0NjcsInZhbF9tYXJnZV9uZXQiOjguNzI1OTc2MTM4LCJ2YWxfbWFyZ2Vfcm8iOjExLjcwMzg1NzUzLCJ2YWxfYmZyX2NvbW1lcmNpYWwiOm51bGwsInZhbF9mb25kc19yb3VsZW1lbnQiOm51bGwsInZhbF9jYXBleCI6bnVsbCwidmFsX2ZsdXhfYXByZXNfY2FwZXgiOm51bGwsInZhbF9pbnRlbnNpdGVfY2FwZXgiOm51bGwsInZhbF9yb2EiOm51bGwsInZhbF9yb2UiOm51bGwsInZhbF9yb3RhdGlvbl9hY3RpZiI6bnVsbCwidmFsX2RzbyI6bnVsbCwidmFsX2NvdXZlcnR1cmVfYWNoYXRzIjpudWxsLCJ2YWxfZGVsYWlfZm91cm5pc3NldXJzX3Byb3h5IjpudWxsLCJ2YWxfY3ljbGVfcHJveHkiOm51bGwsInZhbF9jaGFyZ2VzX2NhIjpudWxsfSx7InllYXIiOjIwMTYsInZhbF9hY2hhdHMiOm51bGwsInZhbF9hY3RpZiI6bnVsbCwidmFsX2FjdGlmX2NvdXJhbnQiOm51bGwsInZhbF9hdXRyZXNfY2hhcmdlcyI6bnVsbCwidmFsX2F1dHJlc19wcm9kdWl0cyI6bnVsbCwidmFsX2NhIjo1NjM3NiwidmFsX2NhcGl0YXV4IjpudWxsLCJ2YWxfY2xpZW50cyI6bnVsbCwidmFsX2RlbHRhX2Nhc2giOm51bGwsInZhbF9kb3RhdGlvbnMiOm51bGwsInZhbF9lYmUiOjYwNTcsInZhbF9maW5hbmNpZXIiOm51bGwsInZhbF9mbHV4X2ZpbiI6bnVsbCwidmFsX2ZsdXhfaW52IjpudWxsLCJ2YWxfZmx1eF9vcCI6bnVsbCwidmFsX2ZvdXJuaXNzZXVycyI6bnVsbCwidmFsX2xpcXVpZGl0ZXMiOm51bGwsInZhbF9uZXQiOjU1NTIsInZhbF9wYXJ0X2dyb3VwZSI6bnVsbCwidmFsX3Bhc3NpZl9jb3VyYW50IjpudWxsLCJ2YWxfcGFzc2lmX2xvbmciOm51bGwsInZhbF9wZXJzb25uZWwiOm51bGwsInZhbF9wcm9kdWN0aW9uX3N0b2NrZWUiOm51bGwsInZhbF9yZXByaXNlcyI6bnVsbCwidmFsX3JvIjo3MzI1LCJ2YWxfc2VydmljZXMiOm51bGwsInZhbF9zdG9ja3MiOm51bGwsInZhbF90YXhlcyI6bnVsbCwidmFsX3RyZXNvcmVyaWVfcGFzc2l2ZSI6bnVsbCwidmFsX3ZhIjpudWxsLCJ2YWxfY3BpIjoxMzQuODQ0ODcwMiwidmFsX2NhX2NvbnN0YW50Ijo4NzU5My45Mjk2NDAwMDAwMDIsInZhbF9jcm9pc3NhbmNlIjoxMC40NDgwNTM2LCJ2YWxfY3JvaXNzYW5jZV9yZWVsbGUiOjMuODA2ODEwNjcxLCJ2YWxfbWFyZ2VfZWJlIjoxMC43NDM5MzM1OSwidmFsX21hcmdlX25ldCI6OS44NDgxNjIzMzksInZhbF9tYXJnZV9ybyI6MTIuOTkzMTE3NjQsInZhbF9iZnJfY29tbWVyY2lhbCI6bnVsbCwidmFsX2ZvbmRzX3JvdWxlbWVudCI6bnVsbCwidmFsX2NhcGV4IjpudWxsLCJ2YWxfZmx1eF9hcHJlc19jYXBleCI6bnVsbCwidmFsX2ludGVuc2l0ZV9jYXBleCI6bnVsbCwidmFsX3JvYSI6bnVsbCwidmFsX3JvZSI6bnVsbCwidmFsX3JvdGF0aW9uX2FjdGlmIjpudWxsLCJ2YWxfZHNvIjpudWxsLCJ2YWxfY291dmVydHVyZV9hY2hhdHMiOm51bGwsInZhbF9kZWxhaV9mb3Vybmlzc2V1cnNfcHJveHkiOm51bGwsInZhbF9jeWNsZV9wcm94eSI6bnVsbCwidmFsX2NoYXJnZXNfY2EiOm51bGx9LHsieWVhciI6MjAxNywidmFsX2FjaGF0cyI6bnVsbCwidmFsX2FjdGlmIjpudWxsLCJ2YWxfYWN0aWZfY291cmFudCI6bnVsbCwidmFsX2F1dHJlc19jaGFyZ2VzIjpudWxsLCJ2YWxfYXV0cmVzX3Byb2R1aXRzIjpudWxsLCJ2YWxfY2EiOjU4NTY4LCJ2YWxfY2FwaXRhdXgiOm51bGwsInZhbF9jbGllbnRzIjpudWxsLCJ2YWxfZGVsdGFfY2FzaCI6bnVsbCwidmFsX2RvdGF0aW9ucyI6bnVsbCwidmFsX2ViZSI6ODA0MiwidmFsX2ZpbmFuY2llciI6bnVsbCwidmFsX2ZsdXhfZmluIjpudWxsLCJ2YWxfZmx1eF9pbnYiOm51bGwsInZhbF9mbHV4X29wIjpudWxsLCJ2YWxfZm91cm5pc3NldXJzIjpudWxsLCJ2YWxfbGlxdWlkaXRlcyI6bnVsbCwidmFsX25ldCI6NjQ5OSwidmFsX3BhcnRfZ3JvdXBlIjpudWxsLCJ2YWxfcGFzc2lmX2NvdXJhbnQiOm51bGwsInZhbF9wYXNzaWZfbG9uZyI6bnVsbCwidmFsX3BlcnNvbm5lbCI6bnVsbCwidmFsX3Byb2R1Y3Rpb25fc3RvY2tlZSI6bnVsbCwidmFsX3JlcHJpc2VzIjpudWxsLCJ2YWxfcm8iOjgzMDksInZhbF9zZXJ2aWNlcyI6bnVsbCwidmFsX3N0b2NrcyI6bnVsbCwidmFsX3RheGVzIjpudWxsLCJ2YWxfdHJlc29yZXJpZV9wYXNzaXZlIjpudWxsLCJ2YWxfdmEiOm51bGwsInZhbF9jcGkiOjE0Mi4zODQyMDMyLCJ2YWxfY2FfY29uc3RhbnQiOjg2MTgxLjI0NTQyMDAwMDAwNywidmFsX2Nyb2lzc2FuY2UiOjMuODg4MTc5MzY3LCJ2YWxfY3JvaXNzYW5jZV9yZWVsbGUiOi0xLjYxMjc2NDk4MywidmFsX21hcmdlX2ViZSI6MTMuNzMxMDQ3NjcsInZhbF9tYXJnZV9uZXQiOjExLjA5NjUwMzIxLCJ2YWxfbWFyZ2Vfcm8iOjE0LjE4NjkyODAyLCJ2YWxfYmZyX2NvbW1lcmNpYWwiOm51bGwsInZhbF9mb25kc19yb3VsZW1lbnQiOm51bGwsInZhbF9jYXBleCI6bnVsbCwidmFsX2ZsdXhfYXByZXNfY2FwZXgiOm51bGwsInZhbF9pbnRlbnNpdGVfY2FwZXgiOm51bGwsInZhbF9yb2EiOm51bGwsInZhbF9yb2UiOm51bGwsInZhbF9yb3RhdGlvbl9hY3RpZiI6bnVsbCwidmFsX2RzbyI6bnVsbCwidmFsX2NvdXZlcnR1cmVfYWNoYXRzIjpudWxsLCJ2YWxfZGVsYWlfZm91cm5pc3NldXJzX3Byb3h5IjpudWxsLCJ2YWxfY3ljbGVfcHJveHkiOm51bGwsInZhbF9jaGFyZ2VzX2NhIjpudWxsfSx7InllYXIiOjIwMTgsInZhbF9hY2hhdHMiOm51bGwsInZhbF9hY3RpZiI6bnVsbCwidmFsX2FjdGlmX2NvdXJhbnQiOm51bGwsInZhbF9hdXRyZXNfY2hhcmdlcyI6bnVsbCwidmFsX2F1dHJlc19wcm9kdWl0cyI6bnVsbCwidmFsX2NhIjo2MzA1NSwidmFsX2NhcGl0YXV4IjpudWxsLCJ2YWxfY2xpZW50cyI6bnVsbCwidmFsX2RlbHRhX2Nhc2giOm51bGwsInZhbF9kb3RhdGlvbnMiOm51bGwsInZhbF9lYmUiOjkwODIsInZhbF9maW5hbmNpZXIiOm51bGwsInZhbF9mbHV4X2ZpbiI6bnVsbCwidmFsX2ZsdXhfaW52IjpudWxsLCJ2YWxfZmx1eF9vcCI6bnVsbCwidmFsX2ZvdXJuaXNzZXVycyI6bnVsbCwidmFsX2xpcXVpZGl0ZXMiOm51bGwsInZhbF9uZXQiOjc1MjUsInZhbF9wYXJ0X2dyb3VwZSI6bnVsbCwidmFsX3Bhc3NpZl9jb3VyYW50IjpudWxsLCJ2YWxfcGFzc2lmX2xvbmciOm51bGwsInZhbF9wZXJzb25uZWwiOm51bGwsInZhbF9wcm9kdWN0aW9uX3N0b2NrZWUiOm51bGwsInZhbF9yZXByaXNlcyI6bnVsbCwidmFsX3JvIjo4ODM1LCJ2YWxfc2VydmljZXMiOm51bGwsInZhbF9zdG9ja3MiOm51bGwsInZhbF90YXhlcyI6bnVsbCwidmFsX3RyZXNvcmVyaWVfcGFzc2l2ZSI6bnVsbCwidmFsX3ZhIjpudWxsLCJ2YWxfY3BpIjoxNDguNDYzOTk0NywidmFsX2NhX2NvbnN0YW50Ijo4ODk4NC4xMzIxNjk5OTk5OTcsInZhbF9jcm9pc3NhbmNlIjo3LjY2MTE4MDE2NywidmFsX2Nyb2lzc2FuY2VfcmVlbGxlIjozLjI1MjMxNjM3MSwidmFsX21hcmdlX2ViZSI6MTQuNDAzMjk4NzEsInZhbF9tYXJnZV9uZXQiOjExLjkzNDAyNTg1LCJ2YWxfbWFyZ2Vfcm8iOjE0LjAxMTU3NzE5LCJ2YWxfYmZyX2NvbW1lcmNpYWwiOm51bGwsInZhbF9mb25kc19yb3VsZW1lbnQiOm51bGwsInZhbF9jYXBleCI6bnVsbCwidmFsX2ZsdXhfYXByZXNfY2FwZXgiOm51bGwsInZhbF9pbnRlbnNpdGVfY2FwZXgiOm51bGwsInZhbF9yb2EiOm51bGwsInZhbF9yb2UiOm51bGwsInZhbF9yb3RhdGlvbl9hY3RpZiI6bnVsbCwidmFsX2RzbyI6bnVsbCwidmFsX2NvdXZlcnR1cmVfYWNoYXRzIjpudWxsLCJ2YWxfZGVsYWlfZm91cm5pc3NldXJzX3Byb3h5IjpudWxsLCJ2YWxfY3ljbGVfcHJveHkiOm51bGwsInZhbF9jaGFyZ2VzX2NhIjpudWxsfSx7InllYXIiOjIwMTksInZhbF9hY2hhdHMiOm51bGwsInZhbF9hY3RpZiI6bnVsbCwidmFsX2FjdGlmX2NvdXJhbnQiOm51bGwsInZhbF9hdXRyZXNfY2hhcmdlcyI6bnVsbCwidmFsX2F1dHJlc19wcm9kdWl0cyI6bnVsbCwidmFsX2NhIjo2NzgzOCwidmFsX2NhcGl0YXV4IjpudWxsLCJ2YWxfY2xpZW50cyI6bnVsbCwidmFsX2RlbHRhX2Nhc2giOm51bGwsInZhbF9kb3RhdGlvbnMiOm51bGwsInZhbF9lYmUiOjk4OTMsInZhbF9maW5hbmNpZXIiOm51bGwsInZhbF9mbHV4X2ZpbiI6bnVsbCwidmFsX2ZsdXhfaW52IjpudWxsLCJ2YWxfZmx1eF9vcCI6bnVsbCwidmFsX2ZvdXJuaXNzZXVycyI6bnVsbCwidmFsX2xpcXVpZGl0ZXMiOm51bGwsInZhbF9uZXQiOjc2MDQsInZhbF9wYXJ0X2dyb3VwZSI6bnVsbCwidmFsX3Bhc3NpZl9jb3VyYW50IjpudWxsLCJ2YWxfcGFzc2lmX2xvbmciOm51bGwsInZhbF9wZXJzb25uZWwiOm51bGwsInZhbF9wcm9kdWN0aW9uX3N0b2NrZWUiOm51bGwsInZhbF9yZXByaXNlcyI6bnVsbCwidmFsX3JvIjo5NDAxLCJ2YWxfc2VydmljZXMiOm51bGwsInZhbF9zdG9ja3MiOm51bGwsInZhbF90YXhlcyI6bnVsbCwidmFsX3RyZXNvcmVyaWVfcGFzc2l2ZSI6bnVsbCwidmFsX3ZhIjpudWxsLCJ2YWxfY3BpIjoxNTEuMzYxNjY3OCwidmFsX2NhX2NvbnN0YW50Ijo5MzkwMS4yMzY3ODAwMDAwMDcsInZhbF9jcm9pc3NhbmNlIjo3LjU4NTQ0MTI4MSwidmFsX2Nyb2lzc2FuY2VfcmVlbGxlIjo1LjUyNTgyMTgzNywidmFsX21hcmdlX2ViZSI6MTQuNTgzMjcxOTEsInZhbF9tYXJnZV9uZXQiOjExLjIwOTA1Njg3LCJ2YWxfbWFyZ2Vfcm8iOjEzLjg1ODAxNDY4LCJ2YWxfYmZyX2NvbW1lcmNpYWwiOm51bGwsInZhbF9mb25kc19yb3VsZW1lbnQiOm51bGwsInZhbF9jYXBleCI6bnVsbCwidmFsX2ZsdXhfYXByZXNfY2FwZXgiOm51bGwsInZhbF9pbnRlbnNpdGVfY2FwZXgiOm51bGwsInZhbF9yb2EiOm51bGwsInZhbF9yb2UiOm51bGwsInZhbF9yb3RhdGlvbl9hY3RpZiI6bnVsbCwidmFsX2RzbyI6bnVsbCwidmFsX2NvdXZlcnR1cmVfYWNoYXRzIjpudWxsLCJ2YWxfZGVsYWlfZm91cm5pc3NldXJzX3Byb3h5IjpudWxsLCJ2YWxfY3ljbGVfcHJveHkiOm51bGwsInZhbF9jaGFyZ2VzX2NhIjpudWxsfSx7InllYXIiOjIwMjAsInZhbF9hY2hhdHMiOm51bGwsInZhbF9hY3RpZiI6bnVsbCwidmFsX2FjdGlmX2NvdXJhbnQiOm51bGwsInZhbF9hdXRyZXNfY2hhcmdlcyI6bnVsbCwidmFsX2F1dHJlc19wcm9kdWl0cyI6bnVsbCwidmFsX2NhIjo3MTQ3NSwidmFsX2NhcGl0YXV4IjpudWxsLCJ2YWxfY2xpZW50cyI6bnVsbCwidmFsX2RlbHRhX2Nhc2giOm51bGwsInZhbF9kb3RhdGlvbnMiOm51bGwsInZhbF9lYmUiOjEwMDA0LCJ2YWxfZmluYW5jaWVyIjpudWxsLCJ2YWxfZmx1eF9maW4iOm51bGwsInZhbF9mbHV4X2ludiI6bnVsbCwidmFsX2ZsdXhfb3AiOm51bGwsInZhbF9mb3Vybmlzc2V1cnMiOm51bGwsInZhbF9saXF1aWRpdGVzIjpudWxsLCJ2YWxfbmV0Ijo1NTcwLCJ2YWxfcGFydF9ncm91cGUiOm51bGwsInZhbF9wYXNzaWZfY291cmFudCI6bnVsbCwidmFsX3Bhc3NpZl9sb25nIjpudWxsLCJ2YWxfcGVyc29ubmVsIjpudWxsLCJ2YWxfcHJvZHVjdGlvbl9zdG9ja2VlIjpudWxsLCJ2YWxfcmVwcmlzZXMiOm51bGwsInZhbF9ybyI6NzQxOCwidmFsX3NlcnZpY2VzIjpudWxsLCJ2YWxfc3RvY2tzIjpudWxsLCJ2YWxfdGF4ZXMiOm51bGwsInZhbF90cmVzb3JlcmllX3Bhc3NpdmUiOm51bGwsInZhbF92YSI6bnVsbCwidmFsX2NwaSI6MTU1LjAxNzI1MDIsInZhbF9jYV9jb25zdGFudCI6OTY2MDIuNDg4OTg5OTk5OTk4LCJ2YWxfY3JvaXNzYW5jZSI6NS4zNjEzMDE5MjUsInZhbF9jcm9pc3NhbmNlX3JlZWxsZSI6Mi44NzY2OTUwMzMsInZhbF9tYXJnZV9lYmUiOjEzLjk5NjUwMjI3LCJ2YWxfbWFyZ2VfbmV0Ijo3Ljc5MjkzNDU5MywidmFsX21hcmdlX3JvIjoxMC4zNzg0NTQsInZhbF9iZnJfY29tbWVyY2lhbCI6bnVsbCwidmFsX2ZvbmRzX3JvdWxlbWVudCI6bnVsbCwidmFsX2NhcGV4IjpudWxsLCJ2YWxfZmx1eF9hcHJlc19jYXBleCI6bnVsbCwidmFsX2ludGVuc2l0ZV9jYXBleCI6bnVsbCwidmFsX3JvYSI6bnVsbCwidmFsX3JvZSI6bnVsbCwidmFsX3JvdGF0aW9uX2FjdGlmIjpudWxsLCJ2YWxfZHNvIjpudWxsLCJ2YWxfY291dmVydHVyZV9hY2hhdHMiOm51bGwsInZhbF9kZWxhaV9mb3Vybmlzc2V1cnNfcHJveHkiOm51bGwsInZhbF9jeWNsZV9wcm94eSI6bnVsbCwidmFsX2NoYXJnZXNfY2EiOm51bGx9LHsieWVhciI6MjAyMSwidmFsX2FjaGF0cyI6bnVsbCwidmFsX2FjdGlmIjpudWxsLCJ2YWxfYWN0aWZfY291cmFudCI6bnVsbCwidmFsX2F1dHJlc19jaGFyZ2VzIjpudWxsLCJ2YWxfYXV0cmVzX3Byb2R1aXRzIjpudWxsLCJ2YWxfY2EiOjgyMTM5LCJ2YWxfY2FwaXRhdXgiOm51bGwsInZhbF9jbGllbnRzIjpudWxsLCJ2YWxfZGVsdGFfY2FzaCI6bnVsbCwidmFsX2RvdGF0aW9ucyI6bnVsbCwidmFsX2ViZSI6MTA0NzYsInZhbF9maW5hbmNpZXIiOm51bGwsInZhbF9mbHV4X2ZpbiI6bnVsbCwidmFsX2ZsdXhfaW52IjpudWxsLCJ2YWxfZmx1eF9vcCI6bnVsbCwidmFsX2ZvdXJuaXNzZXVycyI6bnVsbCwidmFsX2xpcXVpZGl0ZXMiOm51bGwsInZhbF9uZXQiOjc4MTQsInZhbF9wYXJ0X2dyb3VwZSI6bnVsbCwidmFsX3Bhc3NpZl9jb3VyYW50IjpudWxsLCJ2YWxfcGFzc2lmX2xvbmciOm51bGwsInZhbF9wZXJzb25uZWwiOm51bGwsInZhbF9wcm9kdWN0aW9uX3N0b2NrZWUiOm51bGwsInZhbF9yZXByaXNlcyI6bnVsbCwidmFsX3JvIjo5ODIzLCJ2YWxfc2VydmljZXMiOm51bGwsInZhbF9zdG9ja3MiOm51bGwsInZhbF90YXhlcyI6bnVsbCwidmFsX3RyZXNvcmVyaWVfcGFzc2l2ZSI6bnVsbCwidmFsX3ZhIjpudWxsLCJ2YWxfY3BpIjoxNjYuMjE4ODk0NSwidmFsX2NhX2NvbnN0YW50IjoxMDM1MzQuMDUwMDAwMDAwMDAzLCJ2YWxfY3JvaXNzYW5jZSI6MTQuOTE5OTAyMDYsInZhbF9jcm9pc3NhbmNlX3JlZWxsZSI6Ny4xNzUzNDQwOTksInZhbF9tYXJnZV9lYmUiOjEyLjc1Mzk5MDE5LCJ2YWxfbWFyZ2VfbmV0Ijo5LjUxMzE0MjM1NiwidmFsX21hcmdlX3JvIjoxMS45NTg5OTYzNCwidmFsX2Jmcl9jb21tZXJjaWFsIjpudWxsLCJ2YWxfZm9uZHNfcm91bGVtZW50IjpudWxsLCJ2YWxfY2FwZXgiOm51bGwsInZhbF9mbHV4X2FwcmVzX2NhcGV4IjpudWxsLCJ2YWxfaW50ZW5zaXRlX2NhcGV4IjpudWxsLCJ2YWxfcm9hIjpudWxsLCJ2YWxfcm9lIjpudWxsLCJ2YWxfcm90YXRpb25fYWN0aWYiOm51bGwsInZhbF9kc28iOm51bGwsInZhbF9jb3V2ZXJ0dXJlX2FjaGF0cyI6bnVsbCwidmFsX2RlbGFpX2ZvdXJuaXNzZXVyc19wcm94eSI6bnVsbCwidmFsX2N5Y2xlX3Byb3h5IjpudWxsLCJ2YWxfY2hhcmdlc19jYSI6bnVsbH0seyJ5ZWFyIjoyMDIyLCJ2YWxfYWNoYXRzIjotNjM5MzEuMCwidmFsX2FjdGlmIjo4MjY5NC4wLCJ2YWxfYWN0aWZfY291cmFudCI6NjQxNjYuMCwidmFsX2F1dHJlc19jaGFyZ2VzIjotMjk0LjAsInZhbF9hdXRyZXNfcHJvZHVpdHMiOjE0Ni4wLCJ2YWxfY2EiOjgzODE4LCJ2YWxfY2FwaXRhdXgiOjQ5MjU4LjAsInZhbF9jbGllbnRzIjoyNjQwOS4wLCJ2YWxfZGVsdGFfY2FzaCI6LTkwNy4wLCJ2YWxfZG90YXRpb25zIjotNDE0Ni4wLCJ2YWxfZWJlIjoxMjc3NCwidmFsX2ZpbmFuY2llciI6MjkuMCwidmFsX2ZsdXhfZmluIjotNTY0MS4wLCJ2YWxfZmx1eF9pbnYiOi0zMzg0LjAsInZhbF9mbHV4X29wIjo4MTE4LjAsInZhbF9mb3Vybmlzc2V1cnMiOjE4MjAzLjAsInZhbF9saXF1aWRpdGVzIjo4MTIxLjAsInZhbF9uZXQiOjg0MzEsInZhbF9wYXJ0X2dyb3VwZSI6ODQ5Ni4wLCJ2YWxfcGFzc2lmX2NvdXJhbnQiOjMwMDkxLjAsInZhbF9wYXNzaWZfbG9uZyI6MzM0Ni4wLCJ2YWxfcGVyc29ubmVsIjotNDA4Ny4wLCJ2YWxfcHJvZHVjdGlvbl9zdG9ja2VlIjo0MDQuMCwidmFsX3JlcHJpc2VzIjoxODQwLjAsInZhbF9ybyI6MTAzMjAsInZhbF9zZXJ2aWNlcyI6LTI0OTkuMCwidmFsX3N0b2NrcyI6MjIzMDMuMCwidmFsX3RheGVzIjotOTMwLjAsInZhbF90cmVzb3JlcmllX3Bhc3NpdmUiOjQyODYuMCwidmFsX3ZhIjoxNzc5MS4wLCJ2YWxfY3BpIjoxODEuNjE5OTMyLCJ2YWxfY2FfY29uc3RhbnQiOjk2NjkxLjQyNjI0MDAwMDAwMSwidmFsX2Nyb2lzc2FuY2UiOjIuMDQ0MDk1OTg0LCJ2YWxfY3JvaXNzYW5jZV9yZWVsbGUiOi02LjYwOTA1NjM4NywidmFsX21hcmdlX2ViZSI6MTUuMjQwMTYzMjEsInZhbF9tYXJnZV9uZXQiOjEwLjA1ODY5ODYxLCJ2YWxfbWFyZ2Vfcm8iOjEyLjMxMjM5MTEzLCJ2YWxfYmZyX2NvbW1lcmNpYWwiOjMwNTA5LjAsInZhbF9mb25kc19yb3VsZW1lbnQiOjM0MDc1LjAsInZhbF9jYXBleCI6MzU2MS4wLCJ2YWxfZmx1eF9hcHJlc19jYXBleCI6NDU1Ny4wLCJ2YWxfaW50ZW5zaXRlX2NhcGV4Ijo0LjI0ODQ5MDc3OCwidmFsX3JvYSI6bnVsbCwidmFsX3JvZSI6bnVsbCwidmFsX3JvdGF0aW9uX2FjdGlmIjpudWxsLCJ2YWxfZHNvIjpudWxsLCJ2YWxfY291dmVydHVyZV9hY2hhdHMiOm51bGwsInZhbF9kZWxhaV9mb3Vybmlzc2V1cnNfcHJveHkiOm51bGwsInZhbF9jeWNsZV9wcm94eSI6bnVsbCwidmFsX2NoYXJnZXNfY2EiOjg1LjI0MDY0MDQ0fSx7InllYXIiOjIwMjMsInZhbF9hY2hhdHMiOi02MjU0Mi4wLCJ2YWxfYWN0aWYiOjk0OTE0LjAsInZhbF9hY3RpZl9jb3VyYW50Ijo2NTU2OS4wLCJ2YWxfYXV0cmVzX2NoYXJnZXMiOi0zMjcuMCwidmFsX2F1dHJlc19wcm9kdWl0cyI6MTQyLjAsInZhbF9jYSI6ODI5MTcsInZhbF9jYXBpdGF1eCI6NTQzNjcuMCwidmFsX2NsaWVudHMiOjI4OTQ2LjAsInZhbF9kZWx0YV9jYXNoIjotMzg3NS4wLCJ2YWxfZG90YXRpb25zIjotNDc1OC4wLCJ2YWxfZWJlIjoxMjU3MywidmFsX2ZpbmFuY2llciI6LTIzMS4wLCJ2YWxfZmx1eF9maW4iOjEyNjQuMCwidmFsX2ZsdXhfaW52IjotMTE0NDUuMCwidmFsX2ZsdXhfb3AiOjYzMDYuMCwidmFsX2ZvdXJuaXNzZXVycyI6MTkzMDAuMCwidmFsX2xpcXVpZGl0ZXMiOjUzNjYuMCwidmFsX25ldCI6ODUwNSwidmFsX3BhcnRfZ3JvdXBlIjo4NDczLjAsInZhbF9wYXNzaWZfY291cmFudCI6MzIyNDguMCwidmFsX3Bhc3NpZl9sb25nIjo4Mjk5LjAsInZhbF9wZXJzb25uZWwiOi00NDA1LjAsInZhbF9wcm9kdWN0aW9uX3N0b2NrZWUiOi01OS4wLCJ2YWxfcmVwcmlzZXMiOjMxMzIuMCwidmFsX3JvIjoxMDc2MiwidmFsX3NlcnZpY2VzIjotMjQzNC4wLCJ2YWxfc3RvY2tzIjoyMzgyNC4wLCJ2YWxfdGF4ZXMiOi05MDUuMCwidmFsX3RyZXNvcmVyaWVfcGFzc2l2ZSI6NTQwNi4wLCJ2YWxfdmEiOjE3ODgzLjAsInZhbF9jcGkiOjE5OC41NTA4NTc2LCJ2YWxfY2FfY29uc3RhbnQiOjg3NDk1LjU1NTg0MDAwMDAwMSwidmFsX2Nyb2lzc2FuY2UiOi0xLjA3NDk0ODEwMiwidmFsX2Nyb2lzc2FuY2VfcmVlbGxlIjotOS41MTA1MzM0MTEsInZhbF9tYXJnZV9lYmUiOjE1LjE2MzM1NjEzLCJ2YWxfbWFyZ2VfbmV0IjoxMC4yNTcyNDUyLCJ2YWxfbWFyZ2Vfcm8iOjEyLjk3OTI0NDMsInZhbF9iZnJfY29tbWVyY2lhbCI6MzM0NzAuMCwidmFsX2ZvbmRzX3JvdWxlbWVudCI6MzMzMjEuMCwidmFsX2NhcGV4Ijo1NDc2LjAsInZhbF9mbHV4X2FwcmVzX2NhcGV4Ijo4MzAuMCwidmFsX2ludGVuc2l0ZV9jYXBleCI6Ni42MDQxOTQ1NTYsInZhbF9yb2EiOjkuNTc3MjcxMjk0LCJ2YWxfcm9lIjoxNi40MTQ5NTc3OCwidmFsX3JvdGF0aW9uX2FjdGlmIjowLjkzMzcwNzk0MTEsInZhbF9kc28iOjEyMS44MzYxNDM0LCJ2YWxfY291dmVydHVyZV9hY2hhdHMiOjEzNC42MDAzODg1LCJ2YWxfZGVsYWlfZm91cm5pc3NldXJzX3Byb3h5IjoxMDkuNDM1MjE5NSwidmFsX2N5Y2xlX3Byb3h5IjoxNDcuMDAxMzEyNCwidmFsX2NoYXJnZXNfY2EiOjg0Ljc2NjY5NDQxfSx7InllYXIiOjIwMjQsInZhbF9hY2hhdHMiOi02NDA4MC4wLCJ2YWxfYWN0aWYiOjk2ODUyLjAsInZhbF9hY3RpZl9jb3VyYW50Ijo2NDkyOC4wLCJ2YWxfYXV0cmVzX2NoYXJnZXMiOi0zNDcuMCwidmFsX2F1dHJlc19wcm9kdWl0cyI6MTE5LjAsInZhbF9jYSI6ODU0NTcsInZhbF9jYXBpdGF1eCI6NTk0MTMuMCwidmFsX2NsaWVudHMiOjI3MTIwLjAsInZhbF9kZWx0YV9jYXNoIjo3ODIuMCwidmFsX2RvdGF0aW9ucyI6LTYxOTIuMCwidmFsX2ViZSI6MTQyNTcsInZhbF9maW5hbmNpZXIiOjMwMy4wLCJ2YWxfZmx1eF9maW4iOi03MzI0LjAsInZhbF9mbHV4X2ludiI6LTM2NTMuMCwidmFsX2ZsdXhfb3AiOjExNzYwLjAsInZhbF9mb3Vybmlzc2V1cnMiOjIwMjgxLjAsInZhbF9saXF1aWRpdGVzIjo0MzAzLjAsInZhbF9uZXQiOjk1OTksInZhbF9wYXJ0X2dyb3VwZSI6OTUyOS4wLCJ2YWxfcGFzc2lmX2NvdXJhbnQiOjMxNjg4LjAsInZhbF9wYXNzaWZfbG9uZyI6NTc1MS4wLCJ2YWxfcGVyc29ubmVsIjotNDQ3Ny4wLCJ2YWxfcHJvZHVjdGlvbl9zdG9ja2VlIjoyMzYuMCwidmFsX3JlcHJpc2VzIjozNTYwLjAsInZhbF9ybyI6MTEzOTgsInZhbF9zZXJ2aWNlcyI6LTI2MzUuMCwidmFsX3N0b2NrcyI6MjQwMDEuMCwidmFsX3RheGVzIjotMjQ0LjAsInZhbF90cmVzb3JlcmllX3Bhc3NpdmUiOjU1NjAuMCwidmFsX3ZhIjoxODk3OS4wLCJ2YWxfY3BpIjoyMDYuNTg0NDUyOCwidmFsX2NhX2NvbnN0YW50Ijo4NjY2OS4wODA2NTAwMDAwMDQsInZhbF9jcm9pc3NhbmNlIjozLjA2MzMwNDI2OCwidmFsX2Nyb2lzc2FuY2VfcmVlbGxlIjotMC45NDQ1OTEwNDkxLCJ2YWxfbWFyZ2VfZWJlIjoxNi42ODMyNDQyLCJ2YWxfbWFyZ2VfbmV0IjoxMS4yMzI1NDk3LCJ2YWxfbWFyZ2Vfcm8iOjEzLjMzNzcwMiwidmFsX2Jmcl9jb21tZXJjaWFsIjozMDg0MC4wLCJ2YWxfZm9uZHNfcm91bGVtZW50IjozMzI0MC4wLCJ2YWxfY2FwZXgiOjI2MDYuMCwidmFsX2ZsdXhfYXByZXNfY2FwZXgiOjkxNTQuMCwidmFsX2ludGVuc2l0ZV9jYXBleCI6My4wNDk0ODY4NzYsInZhbF9yb2EiOjEwLjAxMTE1OTQzLCJ2YWxfcm9lIjoxNi44NzI5MTI2NCwidmFsX3JvdGF0aW9uX2FjdGlmIjowLjg5MTI2MzMxMDUsInZhbF9kc28iOjExOS43MzMyNTc3LCJ2YWxfY291dmVydHVyZV9hY2hhdHMiOjEzNi4yMDU3MTk0LCJ2YWxfZGVsYWlfZm91cm5pc3NldXJzX3Byb3h5IjoxMTIuNzI2Nzg2OCwidmFsX2N5Y2xlX3Byb3h5IjoxNDMuMjEyMTkwMiwidmFsX2NoYXJnZXNfY2EiOjgzLjU5MjkxODA4fSx7InllYXIiOjIwMjUsInZhbF9hY2hhdHMiOi02MjU4NS4wLCJ2YWxfYWN0aWYiOjEwNzkyNC4wLCJ2YWxfYWN0aWZfY291cmFudCI6NjUwODMuMCwidmFsX2F1dHJlc19jaGFyZ2VzIjotNDE1LjAsInZhbF9hdXRyZXNfcHJvZHVpdHMiOjI0NS4wLCJ2YWxfY2EiOjg0MTk3LCJ2YWxfY2FwaXRhdXgiOjY0Nzg3LjAsInZhbF9jbGllbnRzIjoyNjI1My4wLCJ2YWxfZGVsdGFfY2FzaCI6LTU0NzAuMCwidmFsX2RvdGF0aW9ucyI6LTYzNjIuMCwidmFsX2ViZSI6MTMwMDAsInZhbF9maW5hbmNpZXIiOjIzOC4wLCJ2YWxfZmx1eF9maW4iOi0zMDU3LjAsInZhbF9mbHV4X2ludiI6LTEyMTM1LjAsInZhbF9mbHV4X29wIjo5NzIzLjAsInZhbF9mb3Vybmlzc2V1cnMiOjE3NjY3LjAsInZhbF9saXF1aWRpdGVzIjo0NTY5LjAsInZhbF9uZXQiOjk0NjksInZhbF9wYXJ0X2dyb3VwZSI6OTQxMy4wLCJ2YWxfcGFzc2lmX2NvdXJhbnQiOjM2MzQ4LjAsInZhbF9wYXNzaWZfbG9uZyI6Njc5MC4wLCJ2YWxfcGVyc29ubmVsIjotNDkyNS4wLCJ2YWxfcHJvZHVjdGlvbl9zdG9ja2VlIjotNTc4LjAsInZhbF9yZXByaXNlcyI6NDkzOS4wLCJ2YWxfcm8iOjExNDA3LCJ2YWxfc2VydmljZXMiOi0yODQ0LjAsInZhbF9zdG9ja3MiOjI0Mjg2LjAsInZhbF90YXhlcyI6LTI2NS4wLCJ2YWxfdHJlc29yZXJpZV9wYXNzaXZlIjoxMTI5Ni4wLCJ2YWxfdmEiOjE4MTkwLjAsInZhbF9jcGkiOjIwOS41MTQ1NDY1LCJ2YWxfY2FfY29uc3RhbnQiOjg0MTk3LjAsInZhbF9jcm9pc3NhbmNlIjotMS40NzQ0MjU3MzUsInZhbF9jcm9pc3NhbmNlX3JlZWxsZSI6LTIuODUyMzIxMzA2LCJ2YWxfbWFyZ2VfZWJlIjoxNS40Mzk5ODAwNSwidmFsX21hcmdlX25ldCI6MTEuMjQ2MjQzOTMsInZhbF9tYXJnZV9ybyI6MTMuNTQ3OTg4NjUsInZhbF9iZnJfY29tbWVyY2lhbCI6MzI4NzIuMCwidmFsX2ZvbmRzX3JvdWxlbWVudCI6Mjg3MzUuMCwidmFsX2NhcGV4IjozMjI0LjAsInZhbF9mbHV4X2FwcmVzX2NhcGV4Ijo2NDk5LjAsInZhbF9pbnRlbnNpdGVfY2FwZXgiOjMuODI5MTE1MDUyLCJ2YWxfcm9hIjo5LjI0ODE1NDA4MSwidmFsX3JvZSI6MTUuMjQ3OTg3MTIsInZhbF9yb3RhdGlvbl9hY3RpZiI6MC44MjIzMzI2OTUyLCJ2YWxfZHNvIjoxMTUuNjg3ODgwOCwidmFsX2NvdXZlcnR1cmVfYWNoYXRzIjoxNDAuODA2NTQzMSwidmFsX2RlbGFpX2ZvdXJuaXNzZXVyc19wcm94eSI6MTEwLjY1NzY2NTYsInZhbF9jeWNsZV9wcm94eSI6MTQ1LjgzNjc1ODMsInZhbF9jaGFyZ2VzX2NhIjo4My44NzM1MzQ2OX1d\", BinaryEncoding.Base64))),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"year\", Int64.Type}, {\"val_achats\", type number}, {\"val_actif\", type number}, {\"val_actif_courant\", type number}, {\"val_autres_charges\", type number}, {\"val_autres_produits\", type number}, {\"val_ca\", type number}, {\"val_capitaux\", type number}, {\"val_clients\", type number}, {\"val_delta_cash\", type number}, {\"val_dotations\", type number}, {\"val_ebe\", type number}, {\"val_financier\", type number}, {\"val_flux_fin\", type number}, {\"val_flux_inv\", type number}, {\"val_flux_op\", type number}, {\"val_fournisseurs\", type number}, {\"val_liquidites\", type number}, {\"val_net\", type number}, {\"val_part_groupe\", type number}, {\"val_passif_courant\", type number}, {\"val_passif_long\", type number}, {\"val_personnel\", type number}, {\"val_production_stockee\", type number}, {\"val_reprises\", type number}, {\"val_ro\", type number}, {\"val_services\", type number}, {\"val_stocks\", type number}, {\"val_taxes\", type number}, {\"val_tresorerie_passive\", type number}, {\"val_va\", type number}, {\"val_cpi\", type number}, {\"val_ca_constant\", type number}, {\"val_croissance\", type number}, {\"val_croissance_reelle\", type number}, {\"val_marge_ebe\", type number}, {\"val_marge_net\", type number}, {\"val_marge_ro\", type number}, {\"val_bfr_commercial\", type number}, {\"val_fonds_roulement\", type number}, {\"val_capex\", type number}, {\"val_flux_apres_capex\", type number}, {\"val_intensite_capex\", type number}, {\"val_roa\", type number}, {\"val_roe\", type number}, {\"val_rotation_actif\", type number}, {\"val_dso\", type number}, {\"val_couverture_achats\", type number}, {\"val_delai_fournisseurs_proxy\", type number}, {\"val_cycle_proxy\", type number}, {\"val_charges_ca\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Entites",
+        "columns": [
+          {
+            "name": "year",
+            "sourceColumn": "year",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "entite",
+            "sourceColumn": "entite",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "montant",
+            "sourceColumn": "montant",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "variation",
+            "sourceColumn": "variation",
+            "dataType": "double",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Ventes après éliminations",
+            "expression": "SUM(Entites[montant])",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Contribution",
+            "expression": "SUM(Entites[variation])",
+            "formatString": "#,0;(#,0);0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Entites",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Table.FromRecords(Json.Document(Binary.FromText(\"W3sieWVhciI6MjAyMiwiZW50aXRlIjoiQmlvcGhhcm1fU1BBIiwibW9udGFudCI6MTc4OTEuMCwidmFyaWF0aW9uIjpudWxsfSx7InllYXIiOjIwMjIsImVudGl0ZSI6IkJpb3B1cmUiLCJtb250YW50Ijo0MzQzMC4wLCJ2YXJpYXRpb24iOm51bGx9LHsieWVhciI6MjAyMiwiZW50aXRlIjoiQmlvcm1vbmUiLCJtb250YW50IjoxOTguMCwidmFyaWF0aW9uIjpudWxsfSx7InllYXIiOjIwMjIsImVudGl0ZSI6IkRpc3RyaWJ1dGlvbiIsIm1vbnRhbnQiOjQ1ODk5LjAsInZhcmlhdGlvbiI6bnVsbH0seyJ5ZWFyIjoyMDIyLCJlbnRpdGUiOiJFbGltaW5hdGlvbnMiLCJtb250YW50IjotMzM2MjEuMCwidmFyaWF0aW9uIjpudWxsfSx7InllYXIiOjIwMjIsImVudGl0ZSI6IkhISSIsIm1vbnRhbnQiOjgzNC4wLCJ2YXJpYXRpb24iOm51bGx9LHsieWVhciI6MjAyMiwiZW50aXRlIjoiSU1QU0EiLCJtb250YW50Ijo0ODY1LjAsInZhcmlhdGlvbiI6bnVsbH0seyJ5ZWFyIjoyMDIyLCJlbnRpdGUiOiJJbnRlcndhdmUiLCJtb250YW50IjozLjAsInZhcmlhdGlvbiI6bnVsbH0seyJ5ZWFyIjoyMDIyLCJlbnRpdGUiOiJMb2dpc3RpY3MiLCJtb250YW50IjoyNjI1LjAsInZhcmlhdGlvbiI6bnVsbH0seyJ5ZWFyIjoyMDIyLCJlbnRpdGUiOiJQcm9mYW0iLCJtb250YW50IjoxNjkzLjAsInZhcmlhdGlvbiI6bnVsbH0seyJ5ZWFyIjoyMDIzLCJlbnRpdGUiOiJCaW9waGFybV9TUEEiLCJtb250YW50IjoxODI2NC4wLCJ2YXJpYXRpb24iOjM3My4wfSx7InllYXIiOjIwMjMsImVudGl0ZSI6IkJpb3B1cmUiLCJtb250YW50IjozOTE0Ny4wLCJ2YXJpYXRpb24iOi00MjgzLjB9LHsieWVhciI6MjAyMywiZW50aXRlIjoiQmlvcm1vbmUiLCJtb250YW50IjoxMzg0LjAsInZhcmlhdGlvbiI6MTE4Ni4wfSx7InllYXIiOjIwMjMsImVudGl0ZSI6IkRpc3RyaWJ1dGlvbiIsIm1vbnRhbnQiOjQ4NzY5LjAsInZhcmlhdGlvbiI6Mjg3MC4wfSx7InllYXIiOjIwMjMsImVudGl0ZSI6IkVsaW1pbmF0aW9ucyIsIm1vbnRhbnQiOi0zMzU5MC4wLCJ2YXJpYXRpb24iOjMxLjB9LHsieWVhciI6MjAyMywiZW50aXRlIjoiSEhJIiwibW9udGFudCI6MTAzNC4wLCJ2YXJpYXRpb24iOjIwMC4wfSx7InllYXIiOjIwMjMsImVudGl0ZSI6IklNUFNBIiwibW9udGFudCI6NDQ3NC4wLCJ2YXJpYXRpb24iOi0zOTEuMH0seyJ5ZWFyIjoyMDIzLCJlbnRpdGUiOiJJbnRlcndhdmUiLCJtb250YW50IjoxLjAsInZhcmlhdGlvbiI6LTIuMH0seyJ5ZWFyIjoyMDIzLCJlbnRpdGUiOiJMb2dpc3RpY3MiLCJtb250YW50IjoyNjYwLjAsInZhcmlhdGlvbiI6MzUuMH0seyJ5ZWFyIjoyMDIzLCJlbnRpdGUiOiJQcm9mYW0iLCJtb250YW50Ijo3NzQuMCwidmFyaWF0aW9uIjotOTE5LjB9LHsieWVhciI6MjAyNCwiZW50aXRlIjoiQmlvcGhhcm1fU1BBIiwibW9udGFudCI6MTQ4MjQuMCwidmFyaWF0aW9uIjotMzQ0MC4wfSx7InllYXIiOjIwMjQsImVudGl0ZSI6IkJpb3B1cmUiLCJtb250YW50IjozOTQ4OS4wLCJ2YXJpYXRpb24iOjM0Mi4wfSx7InllYXIiOjIwMjQsImVudGl0ZSI6IkJpb3Jtb25lIiwibW9udGFudCI6OTYyLjAsInZhcmlhdGlvbiI6LTQyMi4wfSx7InllYXIiOjIwMjQsImVudGl0ZSI6IkRpc3RyaWJ1dGlvbiIsIm1vbnRhbnQiOjUwMzE2LjAsInZhcmlhdGlvbiI6MTU0Ny4wfSx7InllYXIiOjIwMjQsImVudGl0ZSI6IkVsaW1pbmF0aW9ucyIsIm1vbnRhbnQiOi0zMDkwNy4wLCJ2YXJpYXRpb24iOjI2ODMuMH0seyJ5ZWFyIjoyMDI0LCJlbnRpdGUiOiJISEkiLCJtb250YW50IjoxMjcxLjAsInZhcmlhdGlvbiI6MjM3LjB9LHsieWVhciI6MjAyNCwiZW50aXRlIjoiSU1QU0EiLCJtb250YW50Ijo0NTE1LjAsInZhcmlhdGlvbiI6NDEuMH0seyJ5ZWFyIjoyMDI0LCJlbnRpdGUiOiJJbnRlcndhdmUiLCJtb250YW50IjpudWxsLCJ2YXJpYXRpb24iOi0xLjB9LHsieWVhciI6MjAyNCwiZW50aXRlIjoiTG9naXN0aWNzIiwibW9udGFudCI6MjY5NS4wLCJ2YXJpYXRpb24iOjM1LjB9LHsieWVhciI6MjAyNCwiZW50aXRlIjoiUHJvZmFtIiwibW9udGFudCI6MjI5Mi4wLCJ2YXJpYXRpb24iOjE1MTguMH0seyJ5ZWFyIjoyMDI1LCJlbnRpdGUiOiJCaW9waGFybV9TUEEiLCJtb250YW50IjoxNTMwMC4wLCJ2YXJpYXRpb24iOjQ3Ni4wfSx7InllYXIiOjIwMjUsImVudGl0ZSI6IkJpb3B1cmUiLCJtb250YW50IjozNzM3My4wLCJ2YXJpYXRpb24iOi0yMTE2LjB9LHsieWVhciI6MjAyNSwiZW50aXRlIjoiQmlvcm1vbmUiLCJtb250YW50IjoxMDM5LjAsInZhcmlhdGlvbiI6NzcuMH0seyJ5ZWFyIjoyMDI1LCJlbnRpdGUiOiJEaXN0cmlidXRpb24iLCJtb250YW50Ijo0ODU4OC4wLCJ2YXJpYXRpb24iOi0xNzI4LjB9LHsieWVhciI6MjAyNSwiZW50aXRlIjoiRWxpbWluYXRpb25zIiwibW9udGFudCI6LTI3NTA0LjAsInZhcmlhdGlvbiI6MzQwMy4wfSx7InllYXIiOjIwMjUsImVudGl0ZSI6IkhISSIsIm1vbnRhbnQiOjExMTYuMCwidmFyaWF0aW9uIjotMTU1LjB9LHsieWVhciI6MjAyNSwiZW50aXRlIjoiSU1QU0EiLCJtb250YW50Ijo0MDUzLjAsInZhcmlhdGlvbiI6LTQ2Mi4wfSx7InllYXIiOjIwMjUsImVudGl0ZSI6IkxvZ2lzdGljcyIsIm1vbnRhbnQiOjI4MTguMCwidmFyaWF0aW9uIjoxMjMuMH0seyJ5ZWFyIjoyMDI1LCJlbnRpdGUiOiJQcm9mYW0iLCJtb250YW50IjoxNDE0LjAsInZhcmlhdGlvbiI6LTg3OC4wfV0=\", BinaryEncoding.Base64))),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"year\", Int64.Type}, {\"entite\", type text}, {\"montant\", type number}, {\"variation\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Periodes",
+        "columns": [
+          {
+            "name": "period",
+            "sourceColumn": "period",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ca",
+            "sourceColumn": "ca",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ebe",
+            "sourceColumn": "ebe",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ro",
+            "sourceColumn": "ro",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "net",
+            "sourceColumn": "net",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "capex",
+            "sourceColumn": "capex",
+            "dataType": "double",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Ventes intermédiaires",
+            "expression": "SELECTEDVALUE(Periodes[ca])",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Net intermédiaire",
+            "expression": "SELECTEDVALUE(Periodes[net])",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "EBE intermédiaire",
+            "expression": "SELECTEDVALUE(Periodes[ebe])",
+            "formatString": "#,0;(#,0);0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Periodes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Table.FromRecords(Json.Document(Binary.FromText(\"W3sicGVyaW9kIjoiMjAyNS1TMSIsImNhIjo0MDg4MS4wLCJlYmUiOjYxMDcsInJvIjo0OTE2LjAsIm5ldCI6Mzk3MCwiY2FwZXgiOm51bGx9LHsicGVyaW9kIjoiMjAyNS1UMyIsImNhIjpudWxsLCJlYmUiOjMwNDQsInJvIjpudWxsLCJuZXQiOjI3NDAsImNhcGV4IjpudWxsfSx7InBlcmlvZCI6IjIwMjYtUzEiLCJjYSI6NDQwNDIuMCwiZWJlIjo2Mzg4LCJybyI6NDk5OS4wLCJuZXQiOjQyNjcsImNhcGV4IjpudWxsfSx7InBlcmlvZCI6IjIwMjYtVDMiLCJjYSI6MjMzNDguMCwiZWJlIjozMjA1LCJybyI6bnVsbCwibmV0IjoyOTMwLCJjYXBleCI6NjU0LjB9XQ==\", BinaryEncoding.Base64))),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"period\", type text}, {\"ca\", type number}, {\"ebe\", type number}, {\"ro\", type number}, {\"net\", type number}, {\"capex\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "5a1bf602-14a4-418e-9b2d-94492d511607",
+        "fromTable": "Entites",
+        "fromColumn": "year",
+        "toTable": "Annuel",
+        "toColumn": "year"
+      }
+    ]
+  }
+}

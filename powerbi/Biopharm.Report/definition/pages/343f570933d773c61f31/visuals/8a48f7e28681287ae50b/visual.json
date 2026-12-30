@@ -1,0 +1,117 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "8a48f7e28681287ae50b",
+  "position": {
+    "x": 22,
+    "y": 480,
+    "width": 1234,
+    "height": 222,
+    "z": 7,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Annuel"
+                    }
+                  },
+                  "Property": "year"
+                }
+              },
+              "queryRef": "Annuel.year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Annuel"
+                    }
+                  },
+                  "Property": "Marge EBE"
+                }
+              },
+              "queryRef": "Annuel.Marge EBE"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Annuel"
+                    }
+                  },
+                  "Property": "Marge opérationnelle"
+                }
+              },
+              "queryRef": "Annuel.Marge opérationnelle"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Annuel"
+                    }
+                  },
+                  "Property": "Marge nette"
+                }
+              },
+              "queryRef": "Annuel.Marge nette"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Annuel"
+                    }
+                  },
+                  "Property": "Reprises"
+                }
+              },
+              "queryRef": "Annuel.Reprises"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rentabilité · montants en M DA'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
